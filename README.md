@@ -14,7 +14,7 @@ ln -s <clone-path>/command-security-scan/security-scan.md ~/.claude/commands/sec
 
 ## Usage
 
-```
+```text
 /security-scan              # Full security audit
 /security-scan src/         # Scan specific directory
 /security-scan --secrets    # Secrets detection only
